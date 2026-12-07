@@ -155,3 +155,20 @@
       &:nth-child(6) { left: calc(50% + 420px); opacity: 0; }
     }
   }
+/* mobile: keep the slide text readable over the full-bleed image */
+@media (width < 650px) {
+  .content {
+    width: 100%;
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 0;
+    transform: none;
+    padding: 1.5rem 1.25rem 5.5rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.25) 60%, transparent);
+  }
+  .content .title        { font-size: 1.1rem; }
+  .content .description  { font-size: 0.8rem; line-height: 1.6; margin: 0.6rem 0 1rem; }
+  .content button        { padding: 0.6rem 1rem; font-size: 0.8rem; }
+  .item:nth-child(4), .item:nth-child(5), .item:nth-child(6) { opacity: 0.85; }
+}
