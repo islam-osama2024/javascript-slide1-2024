@@ -2,4 +2,6 @@
 
 A practice project: a slider page with six titled slides, built with HTML, CSS, JavaScript and Bootstrap 5.
 
-Files: `index.html`, `style.css`, `main.js`, `css/`, `js/`.
+Live demo: https://islam-osama2024.github.io/javascript-slider/
+
+Files: `index.html`, `style.css`, `main.js`, `images/`, `favicon.svg`.
